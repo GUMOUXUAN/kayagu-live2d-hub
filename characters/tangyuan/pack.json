@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "tangyuan",
+  "creator": {
+    "name": "KayaGu 顾萱",
+    "url": ""
+  },
+  "order": 6,
+  "accent": "#6CA6E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 5
+    }
+  },
+  "license": "Original Character — Tangyuan",
+  "i18n": {
+    "zh-CN": {
+      "name": "汤圆",
+      "studioTitle": "汤圆 Studio",
+      "tagline": "原创角色 · 33 层 2K 拆件",
+      "featureHint": "银白双马尾、精灵尖耳、蓝白天使裙与脸颊创可贴，支持面捕与裙摆物理",
+      "keywords": "汤圆 tangyuan 白发 双马尾 精灵耳 洛丽塔"
+    },
+    "zh-TW": {
+      "name": "湯圓",
+      "studioTitle": "湯圓 Studio",
+      "tagline": "原創角色 · 33 層 2K 拆件",
+      "featureHint": "銀白雙馬尾、精靈尖耳、藍白天使裙與臉頰創可貼",
+      "keywords": "湯圓 tangyuan"
+    },
+    "en": {
+      "name": "Tangyuan",
+      "studioTitle": "Tangyuan Studio",
+      "tagline": "Original OC · 33 Rigged Parts",
+      "featureHint": "Silver-white twintails, elf ears, pastel blue-white Lolita dress & cheek bandage",
+      "keywords": "Tangyuan tangyuan elf twintails lolita"
+    },
+    "ja": {
+      "name": "湯圓 Tangyuan",
+      "studioTitle": "湯圓 Studio",
+      "tagline": "オリジナル · 33パーツ",
+      "featureHint": "銀髪ツインテール・エルフ耳・水色ロリータドレス",
+      "keywords": "湯圓 Tangyuan"
+    },
+    "ko": {
+      "name": "탕위안 Tangyuan",
+      "studioTitle": "탕위안 Studio",
+      "tagline": "오리지널 · 33파츠",
+      "featureHint": "은발 트윈테일, 엘프 귀, 하늘색 로리타 드레스",
+      "keywords": "탕위안 Tangyuan"
+    }
+  }
+}
