@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "name": "KayaGu 顾萱 Live2D Package",
-  "description": "顾萱 KayaGu 原创 Live2D 角色扩展包（35 层 2K 拆件）",
+  "name": "KayaGu Live2D Hub",
+  "description": "KayaGu 制作的原创与定制 Live2D 角色合集扩展包",
   "author": "KayaGu 顾萱",
   "characters": [
     "characters/kayagu/pack.json"
