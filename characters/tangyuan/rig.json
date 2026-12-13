@@ -63,9 +63,9 @@
       "src": "parts/body_inner.png",
       "bounds": {
         "x": 186,
-        "y": 366,
+        "y": 368,
         "w": 1128,
-        "h": 1938
+        "h": 1936
       },
       "visible": true,
       "opacity": 1
@@ -709,10 +709,10 @@
       "meshRows": 14,
       "src": "parts/hair_side_R.png",
       "bounds": {
-        "x": 735,
+        "x": 715,
         "y": 247,
-        "w": 58,
-        "h": 170
+        "w": 86,
+        "h": 206
       },
       "visible": true,
       "opacity": 1
@@ -731,10 +731,10 @@
       "meshRows": 14,
       "src": "parts/hair_side_L.png",
       "bounds": {
-        "x": 936,
+        "x": 928,
         "y": 247,
-        "w": 58,
-        "h": 170
+        "w": 86,
+        "h": 206
       },
       "visible": true,
       "opacity": 1
