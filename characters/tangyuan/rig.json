@@ -107,9 +107,9 @@
       "meshRows": 14,
       "src": "parts/skirt_pleated.png",
       "bounds": {
-        "x": 455,
+        "x": 436,
         "y": 776,
-        "w": 834,
+        "w": 854,
         "h": 554
       },
       "visible": true,
@@ -132,7 +132,7 @@
         "x": 291,
         "y": 471,
         "w": 436,
-        "h": 574
+        "h": 509
       },
       "visible": true,
       "opacity": 1
@@ -154,7 +154,7 @@
         "x": 1002,
         "y": 471,
         "w": 463,
-        "h": 574
+        "h": 502
       },
       "visible": true,
       "opacity": 1
