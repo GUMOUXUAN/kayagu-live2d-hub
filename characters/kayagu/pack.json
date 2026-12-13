@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "kayagu",
+  "creator": {
+    "name": "KayaGu 顾萱",
+    "url": ""
+  },
+  "order": 5,
+  "accent": "#9E2B2B",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.12,
+      "offsetY": 5
+    }
+  },
+  "license": "Original Character — All Rights Reserved by KayaGu 顾萱",
+  "i18n": {
+    "zh-CN": {
+      "name": "顾萱 KayaGu",
+      "studioTitle": "顾萱 KayaGu Studio",
+      "tagline": "原创角色 · 34 层独立拆件",
+      "featureHint": "深蓝短发与绿紫双发卡、独立圆框眼镜，支持转头、眨眼、口型同步与裙摆物理",
+      "keywords": "顾萱 KayaGu kayagu 眼镜 短发 发卡 开衫 百褶裙"
+    },
+    "zh-TW": {
+      "name": "顧萱 KayaGu",
+      "studioTitle": "顧萱 KayaGu Studio",
+      "tagline": "原創角色 · 34 層獨立拆件",
+      "featureHint": "深藍短髮與綠紫雙髮夾、獨立圓框眼鏡，支援轉頭、眨眼、口型同步與裙襬物理",
+      "keywords": "顧萱 KayaGu kayagu 眼鏡 短髮 髮夾"
+    },
+    "en": {
+      "name": "KayaGu",
+      "studioTitle": "KayaGu Studio",
+      "tagline": "Original OC · 34 Rigged Parts",
+      "featureHint": "Navy bob with green/purple hairpins and independent round glasses, full eye/lip sync & skirt physics",
+      "keywords": "KayaGu kayagu glasses bob cardigan skirt"
+    },
+    "ja": {
+      "name": "KayaGu 顧萱",
+      "studioTitle": "KayaGu Studio",
+      "tagline": "オリジナル · 34パーツ",
+      "featureHint": "ネイビーショートと緑紫ヘアピン、丸眼鏡対応。まばたき・リップシンク・スカート物理搭載",
+      "keywords": "KayaGu 顧萱 メガネ ショート"
+    },
+    "ko": {
+      "name": "KayaGu 구쉬안",
+      "studioTitle": "KayaGu Studio",
+      "tagline": "오리지널 · 34파츠",
+      "featureHint": "네이비 단발과 초록/보라 헤어핀, 둥근 안경 지원. 눈 깜빡임·립싱크·치마 물리",
+      "keywords": "KayaGu 구쉬안 안경 단발"
+    }
+  }
+}
